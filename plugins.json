@@ -84,5 +84,25 @@
         "description": "\u0130natTv (inattvhd1.pro) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/patron4123/patl-can123/builds/InatTv.cs3",
         "name": "InatTv"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=mahsundizi10.com&sz=128",
+        "fileHash": "sha256-963e4aa8ebb84e9ddff067c295caa287938a727eff8f1b3097c2f0b3d2a9b148",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patl-can123",
+        "fileSize": 132430,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "MahsunDizi",
+        "description": "MahsunDizi (mahsundizi10.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patl-can123/builds/MahsunDizi.cs3",
+        "name": "MahsunDizi"
     }
 ]
