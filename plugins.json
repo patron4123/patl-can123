@@ -1,1 +1,23 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
+        "fileHash": "sha256-0d6476f2af0e2a1db2fc068052a472604a7257bcd52fcde934b939567f23d36f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patl-can123",
+        "fileSize": 132737,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "FilmMakinesi",
+        "description": "FilmMakinesi (filmmakinesi.to) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patl-can123/builds/FilmMakinesi.cs3",
+        "name": "FilmMakinesi"
+    }
+]
