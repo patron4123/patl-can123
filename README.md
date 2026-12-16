@@ -1,0 +1,14 @@
+# PatlıcanTV
+
+Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri
+
+## CloudStream
+Depo adresi: `https://raw.githubusercontent.com/patron4123/patl-can123/builds/repo.json`
+Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/patron4123/patl-can123/builds/repo.json](cloudstreamrepo://raw.githubusercontent.com/patron4123/patl-can123/builds/repo.json)
+
+## Nuvio
+Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123/patl-can123/builds/manifest.json`
+
+## Siteler
+- **FilmMakinesi** — https://filmmakinesi.to
+
