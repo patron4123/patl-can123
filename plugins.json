@@ -104,5 +104,26 @@
         "description": "MahsunDizi (mahsundizi10.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/patron4123/patl-can123/builds/MahsunDizi.cs3",
         "name": "MahsunDizi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=taraftarium724.tv&sz=128",
+        "fileHash": "sha256-74195c94756c0c80fc5ae9aa03ab6ecd94ad43ad8dc211c0cd981dda5115f292",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patl-can123",
+        "fileSize": 132203,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12002,
+        "internalName": "PATLICANTV",
+        "description": "PATLICANTV (taraftarium724.tv) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patl-can123/builds/PATLICANTV.cs3",
+        "name": "PATLICANTV"
     }
 ]
