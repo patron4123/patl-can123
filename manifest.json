@@ -8,7 +8,7 @@
       "id": "beyazelma",
       "name": "BeyazElma",
       "description": "beyazelma78.com — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "version": "12.0.4",
       "author": "PatlıcanTV",
       "supportedTypes": [
         "movie",
@@ -61,6 +61,28 @@
       "filename": "providers/filmmakinesi.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "inattv",
+      "name": "İnatTv",
+      "description": "inattvhd1.pro — Pêvek ile üretildi",
+      "version": "12.0.4",
+      "author": "PatlıcanTV",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/inattv.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=inattvhd1.pro&sz=128",
       "contentLanguage": [
         "tr"
       ],
