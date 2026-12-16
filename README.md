@@ -10,6 +10,7 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/patron4123/pat
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123/patl-can123/builds/manifest.json`
 
 ## Siteler
+- **BeyazElma** — https://beyazelma78.com
 - **FilmAtöylesi** — https://infilmizle.com
 - **FilmMakinesi** — https://filmmakinesi.to
 
