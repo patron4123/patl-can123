@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=beyazelma78.com&sz=128",
-        "fileHash": "sha256-e5030fdb0b4a36d5d679404e0ddedbf54f6d5f1f5e2847df3d6147c177d77a59",
+        "fileHash": "sha256-6e5b6391992fb17d5eed691535d2181b76e5d960231c113bdb3130a4b25c8e97",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/patron4123/patl-can123",
-        "fileSize": 132382,
+        "fileSize": 132386,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -12,9 +12,10 @@
         ],
         "tvTypes": [
             "Movie",
+            "Live",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 12004,
         "internalName": "BeyazElma",
         "description": "BeyazElma (beyazelma78.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/patron4123/patl-can123/builds/BeyazElma.cs3",
@@ -61,5 +62,27 @@
         "description": "FilmMakinesi (filmmakinesi.to) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/patron4123/patl-can123/builds/FilmMakinesi.cs3",
         "name": "FilmMakinesi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=inattvhd1.pro&sz=128",
+        "fileHash": "sha256-71630c92c14b2ba250df15ed018a5e1968fce1ab8d7f03e6a8e080ad8cb0ba2f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/patl-can123",
+        "fileSize": 132147,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Patl\u0131canTV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "Live",
+            "TvSeries"
+        ],
+        "version": 12004,
+        "internalName": "InatTv",
+        "description": "\u0130natTv (inattvhd1.pro) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/patl-can123/builds/InatTv.cs3",
+        "name": "InatTv"
     }
 ]
