@@ -15,4 +15,4 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - FilmMakinesi — https://filmmakinesi.to
 - İnatTv — https://inattvhd1.pro
 - MahsunDizi — https://mahsundizi10.com
-- taraftarium724.tv — https://taraftarium724.tv
+- PATLICANTV — https://taraftarium724.tv
