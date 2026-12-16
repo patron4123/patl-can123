@@ -1,14 +1,15 @@
 {
-  "builtAt": "2026-12-16T10:07:16.473Z",
+  "builtAt": "2026-12-16T10:10:26.165Z",
   "repo": "patron4123/patl-can123",
-  "sites": 4,
+  "sites": 5,
   "bundles": 0,
   "cloudstreamModules": [
     "BeyazElma",
     "FilmAtoylesi",
     "FilmMakinesi",
-    "InatTv"
+    "InatTv",
+    "MahsunDizi"
   ],
-  "nuvioProviders": 4,
+  "nuvioProviders": 5,
   "errors": []
 }
